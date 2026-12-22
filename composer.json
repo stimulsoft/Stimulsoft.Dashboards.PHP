@@ -7,7 +7,7 @@
   "license": "proprietary",
   "require": {
     "php": ">=7.1",
-    "phpmailer/phpmailer": "^6.6",
+    "phpmailer/phpmailer": "^6.6 || ^7.4",
     "ext-mbstring": "*",
     "ext-json": "*",
     "ext-zlib": "*",
